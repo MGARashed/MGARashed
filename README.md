@@ -4,7 +4,7 @@
 
 <p align="center">
 <a href="https://mgarashed.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=3000&pause=1200&color=C08A00&center=true&vCenter=true&width=560&height=32&lines=PhD+Candidate+at+The+University+of+Western+Australia;Inaugural+John+Cripps+Horticulture+Scholar;Research+Training+Program+(RTP)+Scholar;Apple+Genomics+%7C+Genome+Assembly+%7C+Somatic+Mutations;10%2B+Years+of+Agricultural+Research+at+BARI" alt="PhD Candidate at UWA · Inaugural John Cripps Horticulture Scholar · RTP Scholar · Apple Genomics · 10+ Years of Agricultural Research at BARI" />
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=3000&pause=1200&color=C08A00&center=true&vCenter=true&width=560&height=56&lines=PhD+Candidate+at+The+University+of+Western+Australia;Inaugural+John+Cripps+Horticulture+Scholar;Research+Training+Program+(RTP)+Scholar;Apple+Genomics+%7C+Genome+Assembly+%7C+Somatic+Mutations;10%2B+Years+of+Agricultural+Research+at+BARI" alt="PhD Candidate at UWA · Inaugural John Cripps Horticulture Scholar · RTP Scholar · Apple Genomics · 10+ Years of Agricultural Research at BARI" />
 </a>
 <br/>
   <a href="https://mgarashed.github.io/"><img src="https://img.shields.io/badge/Website-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
