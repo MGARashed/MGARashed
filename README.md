@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:1F4E79,100:2F81F7&height=170&section=header&text=Md%20Golam%20Azam%20(Rashed)&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=Plant%20Breeder%20and%20Geneticist&descSize=28&descAlignY=72" alt="Md Golam Azam (Rashed): Plant Breeder and Geneticist" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:1F4E79,100:2F81F7&height=170&section=header&text=Md%20Golam%20Azam%20(Rashed)&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=Plant%20Breeder%20and%20Geneticist&descSize=28&descAlignY=72" alt="Md Golam Azam (Rashed): Plant Breeder and Geneticist" />
 </p>
 
 <p align="center">
