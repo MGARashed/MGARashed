@@ -1,10 +1,10 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E79,100:2F81F7&height=230&section=header&text=Md%20Golam%20Azam%20(Rashed)&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=Plant%20Breeder%20and%20Geneticist&descSize=30&descAlignY=60&animation=fadeIn" alt="Md Golam Azam (Rashed): Plant Breeder and Geneticist" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:1F4E79,100:2F81F7&height=170&section=header&text=Md%20Golam%20Azam%20(Rashed)&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=Plant%20Breeder%20and%20Geneticist&descSize=28&descAlignY=72" alt="Md Golam Azam (Rashed): Plant Breeder and Geneticist" />
 </p>
 
 <p align="center">
 <a href="https://mgarashed.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=3000&pause=1200&color=C08A00&center=true&vCenter=true&width=560&height=56&lines=PhD+Candidate+at+The+University+of+Western+Australia;Inaugural+John+Cripps+Horticulture+Scholar;Research+Training+Program+(RTP)+Scholar;Apple+Genomics+%7C+Genome+Assembly+%7C+Somatic+Mutations;10%2B+Years+of+Agricultural+Research+at+BARI" alt="PhD Candidate at UWA · Inaugural John Cripps Horticulture Scholar · RTP Scholar · Apple Genomics · 10+ Years of Agricultural Research at BARI" />
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=3000&pause=1200&color=C08A00&center=true&vCenter=true&width=560&height=50&lines=PhD+Candidate+at+The+University+of+Western+Australia;Inaugural+John+Cripps+Horticulture+Scholar;Research+Training+Program+(RTP)+Scholar;Apple+Genomics+%7C+Genome+Assembly+%7C+Somatic+Mutations;10%2B+Years+of+Agricultural+Research+at+BARI" alt="PhD Candidate at UWA · Inaugural John Cripps Horticulture Scholar · RTP Scholar · Apple Genomics · 10+ Years of Agricultural Research at BARI" />
 </a>
 <br/>
   <a href="https://mgarashed.github.io/"><img src="https://img.shields.io/badge/Website-1F4E79?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
@@ -49,7 +49,3 @@
 🤝 Open to collaboration on fruit-tree genomics, somatic mutations and plant breeding
 
 ✉️ Write to me at [md.azam@research.uwa.edu.au](mailto:md.azam@research.uwa.edu.au) (UWA) or [kbdrashedbari@gmail.com](mailto:kbdrashedbari@gmail.com) (personal)
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:1F4E79&height=90&section=footer" alt="" />
-</p>
