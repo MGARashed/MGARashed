@@ -1,6 +1,10 @@
 <p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F4E79,100:2F81F7&height=190&section=header&text=Md%20Golam%20Azam%20(Rashed)&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Plant%20Breeder%20and%20Geneticist&descSize=18&descAlignY=58&animation=fadeIn" alt="Md Golam Azam (Rashed): Plant Breeder and Geneticist" />
+</p>
+
+<p align="center">
 <a href="https://mgarashed.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=2600&pause=300&color=2F81F7&center=true&vCenter=true&multiline=true&width=620&height=112&lines=Md+Golam+Azam+(Rashed);PhD+Candidate+%7C+Plant+Breeder+and+Geneticist;Inaugural+John+Cripps+Horticulture+Scholar+%7C+RTP+Scholar;Apple+Genomics+%7C+Genome+Assembly+%7C+Crop+Breeding" alt="Md Golam Azam (Rashed) · PhD Candidate | Plant Breeder and Geneticist · Inaugural John Cripps Horticulture Scholar | RTP Scholar · Apple Genomics | Genome Assembly | Crop Breeding" />
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=20&duration=3000&pause=1200&color=2F81F7&center=true&vCenter=true&width=560&height=40&lines=PhD+Candidate+at+The+University+of+Western+Australia;Inaugural+John+Cripps+Horticulture+Scholar;Research+Training+Program+(RTP)+Scholar;Apple+Genomics+%7C+Genome+Assembly+%7C+Somatic+Mutations;10%2B+Years+of+Agricultural+Research+at+BARI" alt="PhD Candidate at UWA · Inaugural John Cripps Horticulture Scholar · RTP Scholar · Apple Genomics · 10+ Years of Agricultural Research at BARI" />
 </a>
 </p>
 
@@ -19,7 +23,7 @@
 
 🔬 PhD candidate at the **UWA Institute of Agriculture, The University of Western Australia**, uncovering the genetic basis of fruit-colour variation in Cripps Pink apple and its somatic mutants
 
-🌾 **Scientific Officer (Plant Breeding)** at the Bangladesh Agricultural Research Institute (BARI), with more than ten years of breeding oilseeds, fruit and vegetables
+🌾 **Scientific Officer (Plant Breeding)** at the Bangladesh Agricultural Research Institute (BARI), with more than ten years of research in crop breeding, stress tolerance, hydroponics and farmer outreach
 
 🏅 **Inaugural John Cripps Horticulture Scholar** and **Australian Government Research Training Program (RTP) Scholar**
 
@@ -47,3 +51,7 @@
 🤝 Open to collaboration on fruit-tree genomics, somatic mutations and plant breeding
 
 ✉️ Write to me at [md.azam@research.uwa.edu.au](mailto:md.azam@research.uwa.edu.au) (UWA) or [kbdrashedbari@gmail.com](mailto:kbdrashedbari@gmail.com) (personal)
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:1F4E79&height=90&section=footer" alt="" />
+</p>
